@@ -1,0 +1,8 @@
+Designator,Value,Note
+J2,BUS_IN,"hand-solder (THT, back side)"
+J3,BUS_OUT,"hand-solder (THT, back side)"
+M1,BKA30D-R5C,"hand-solder (THT, back side)"
+M2,BKA30D-R5C,"hand-solder (THT, back side)"
+M3,BKA30D-R5C,"hand-solder (THT, back side)"
+R13,4.7k,DNP
+R14,4.7k,DNP

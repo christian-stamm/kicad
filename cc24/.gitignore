@@ -1,0 +1,15 @@
+# KiCad
+*-backups/
+*.lck
+~*.lck
+_autosave-*
+*.kicad_prl
+fp-info-cache
+*.bak
+# Konnect
+.konnect-transaction-*.json
+.konnect/baselines/
+# routing scratch / logs / local tool config
+route/
+logs/
+.mcp.json
